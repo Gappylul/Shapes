@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <root>
+    <file name="QueriesGenerated.java">
+      <unit at="224,0,227,0" name="Shapes.generator.templates.QueriesGenerated$CONCEPTS" />
+      <unit at="228,0,233,0" name="Shapes.generator.templates.QueriesGenerated$LINKS" />
+      <unit at="214,0,223,0" name="Shapes.generator.templates.QueriesGenerated$PROPS" />
+      <unit at="103,0,118,0" name="Shapes.generator.templates.QueriesGenerated$SNsQ" />
+      <unit at="187,0,213,0" name="Shapes.generator.templates.QueriesGenerated$RTQ" />
+      <unit at="138,0,172,0" name="Shapes.generator.templates.QueriesGenerated$PVQ" />
+      <unit at="36,0,234,0" name="Shapes.generator.templates.QueriesGenerated" />
+    </file>
+  </root>
+  <root nodeRef="r:f4a4507b-8a6c-4054-9aa3-050507351fe7(Shapes.generator.templates@generator)/3702418761450268081">
+    <file name="QueriesGenerated.java">
+      <node id="3702418761450858863" at="41,88,42,78" concept="1" />
+      <node id="3702418761450845149" at="44,88,45,78" concept="1" />
+      <node id="3702418761450868602" at="89,104,90,78" concept="1" />
+      <node id="3702418761450868595" at="94,14,95,58" concept="0" />
+      <node id="3702418761450868595" at="111,15,112,87" concept="1" />
+      <node id="3702418761450858853" at="120,14,121,178" concept="0" />
+      <node id="3702418761450845139" at="121,178,122,184" concept="0" />
+      <node id="3702418761450858853" at="147,15,148,66" concept="1" />
+      <node id="3702418761450845139" at="149,15,150,66" concept="1" />
+      <node id="3702418761450858856" at="41,0,44,0" concept="2" trace="propertyMacro_GetValue_1_0#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450845142" at="44,0,47,0" concept="2" trace="propertyMacro_GetValue_1_1#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450868595" at="89,0,92,0" concept="2" trace="sourceNodesQuery_1_0#(Ljetbrains/mps/generator/template/SourceSubstituteMacroNodesContext;)Ljava/lang/Iterable;" />
+      <scope id="3702418761450858857" at="41,88,42,78" />
+      <scope id="3702418761450845143" at="44,88,45,78" />
+      <scope id="3702418761450868596" at="89,104,90,78" />
+      <scope id="3702418761450868595" at="111,15,112,87" />
+      <scope id="3702418761450858853" at="147,15,148,66" />
+      <scope id="3702418761450845139" at="149,15,150,66" />
+      <scope id="3702418761450858856" at="41,0,44,0">
+        <var name="_context" id="3702418761450858856" />
+      </scope>
+      <scope id="3702418761450845142" at="44,0,47,0">
+        <var name="_context" id="3702418761450845142" />
+      </scope>
+      <scope id="3702418761450868595" at="89,0,92,0">
+        <var name="_context" id="3702418761450868595" />
+      </scope>
+    </file>
+  </root>
+  <root nodeRef="r:f4a4507b-8a6c-4054-9aa3-050507351fe7(Shapes.generator.templates@generator)/3702418761450879854">
+    <file name="QueriesGenerated.java">
+      <node id="3702418761450892200" at="47,88,48,76" concept="1" />
+      <node id="3702418761450893203" at="50,88,51,76" concept="1" />
+      <node id="3702418761450893394" at="53,88,54,81" concept="1" />
+      <node id="3702418761450893758" at="56,88,57,81" concept="1" />
+      <node id="3702418761451217130" at="71,93,72,165" concept="1" />
+      <node id="3702418761450986801" at="74,93,75,526" concept="1" />
+      <node id="3702418761451224116" at="77,93,78,165" concept="1" />
+      <node id="3702418761450892190" at="122,184,123,175" concept="0" />
+      <node id="3702418761450893193" at="123,175,124,175" concept="0" />
+      <node id="3702418761450893384" at="124,175,125,175" concept="0" />
+      <node id="3702418761450893748" at="125,175,126,175" concept="0" />
+      <node id="3702418761450892190" at="151,15,152,66" concept="1" />
+      <node id="3702418761450893193" at="153,15,154,66" concept="1" />
+      <node id="3702418761450893384" at="155,15,156,66" concept="1" />
+      <node id="3702418761450893748" at="157,15,158,66" concept="1" />
+      <node id="3702418761451199519" at="173,3,174,59" concept="0" />
+      <node id="3702418761450986621" at="174,59,175,61" concept="0" />
+      <node id="3702418761451223005" at="175,61,176,59" concept="0" />
+      <node id="3702418761451199519" at="196,15,197,70" concept="1" />
+      <node id="3702418761450986621" at="198,15,199,70" concept="1" />
+      <node id="3702418761451223005" at="200,15,201,70" concept="1" />
+      <node id="3702418761450892193" at="47,0,50,0" concept="2" trace="propertyMacro_GetValue_2_0#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450893196" at="50,0,53,0" concept="2" trace="propertyMacro_GetValue_2_1#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450893387" at="53,0,56,0" concept="2" trace="propertyMacro_GetValue_2_2#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450893751" at="56,0,59,0" concept="2" trace="propertyMacro_GetValue_2_3#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451199520" at="71,0,74,0" concept="2" trace="referenceMacro_GetReferent_2_0#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761450986622" at="74,0,77,0" concept="2" trace="referenceMacro_GetReferent_2_1#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451223006" at="77,0,80,0" concept="2" trace="referenceMacro_GetReferent_2_2#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <scope id="3702418761450892194" at="47,88,48,76" />
+      <scope id="3702418761450893197" at="50,88,51,76" />
+      <scope id="3702418761450893388" at="53,88,54,81" />
+      <scope id="3702418761450893752" at="56,88,57,81" />
+      <scope id="3702418761451199521" at="71,93,72,165" />
+      <scope id="3702418761450986623" at="74,93,75,526" />
+      <scope id="3702418761451223007" at="77,93,78,165" />
+      <scope id="3702418761450892190" at="151,15,152,66" />
+      <scope id="3702418761450893193" at="153,15,154,66" />
+      <scope id="3702418761450893384" at="155,15,156,66" />
+      <scope id="3702418761450893748" at="157,15,158,66" />
+      <scope id="3702418761451199519" at="196,15,197,70" />
+      <scope id="3702418761450986621" at="198,15,199,70" />
+      <scope id="3702418761451223005" at="200,15,201,70" />
+      <scope id="3702418761450892193" at="47,0,50,0">
+        <var name="_context" id="3702418761450892193" />
+      </scope>
+      <scope id="3702418761450893196" at="50,0,53,0">
+        <var name="_context" id="3702418761450893196" />
+      </scope>
+      <scope id="3702418761450893387" at="53,0,56,0">
+        <var name="_context" id="3702418761450893387" />
+      </scope>
+      <scope id="3702418761450893751" at="56,0,59,0">
+        <var name="_context" id="3702418761450893751" />
+      </scope>
+      <scope id="3702418761451199520" at="71,0,74,0">
+        <var name="_context" id="3702418761451199520" />
+      </scope>
+      <scope id="3702418761450986622" at="74,0,77,0">
+        <var name="_context" id="3702418761450986622" />
+      </scope>
+      <scope id="3702418761451223006" at="77,0,80,0">
+        <var name="_context" id="3702418761451223006" />
+      </scope>
+    </file>
+  </root>
+  <root nodeRef="r:f4a4507b-8a6c-4054-9aa3-050507351fe7(Shapes.generator.templates@generator)/3702418761450880440">
+    <file name="QueriesGenerated.java">
+      <node id="3702418761451069982" at="59,88,60,85" concept="1" />
+      <node id="3702418761451070806" at="62,88,63,85" concept="1" />
+      <node id="3702418761451070997" at="65,88,66,79" concept="1" />
+      <node id="3702418761451071231" at="68,88,69,79" concept="1" />
+      <node id="3702418761451233899" at="80,93,81,165" concept="1" />
+      <node id="3702418761451074220" at="83,93,84,526" concept="1" />
+      <node id="3702418761451241422" at="86,93,87,165" concept="1" />
+      <node id="3702418761451069972" at="126,175,127,175" concept="0" />
+      <node id="3702418761451070796" at="127,175,128,175" concept="0" />
+      <node id="3702418761451070987" at="128,175,129,175" concept="0" />
+      <node id="3702418761451071221" at="129,175,130,175" concept="0" />
+      <node id="3702418761451069972" at="159,15,160,66" concept="1" />
+      <node id="3702418761451070796" at="161,15,162,66" concept="1" />
+      <node id="3702418761451070987" at="163,15,164,66" concept="1" />
+      <node id="3702418761451071221" at="165,15,166,66" concept="1" />
+      <node id="3702418761451233493" at="176,59,177,59" concept="0" />
+      <node id="3702418761451071498" at="177,59,178,61" concept="0" />
+      <node id="3702418761451240316" at="178,61,179,59" concept="0" />
+      <node id="3702418761451233493" at="202,15,203,70" concept="1" />
+      <node id="3702418761451071498" at="204,15,205,70" concept="1" />
+      <node id="3702418761451240316" at="206,15,207,70" concept="1" />
+      <node id="3702418761451069975" at="59,0,62,0" concept="2" trace="propertyMacro_GetValue_3_0#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451070799" at="62,0,65,0" concept="2" trace="propertyMacro_GetValue_3_1#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451070990" at="65,0,68,0" concept="2" trace="propertyMacro_GetValue_3_2#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451071224" at="68,0,71,0" concept="2" trace="propertyMacro_GetValue_3_3#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451233494" at="80,0,83,0" concept="2" trace="referenceMacro_GetReferent_3_0#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451074218" at="83,0,86,0" concept="2" trace="referenceMacro_GetReferent_3_1#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <node id="3702418761451240317" at="86,0,89,0" concept="2" trace="referenceMacro_GetReferent_3_2#(Ljetbrains/mps/generator/template/ReferenceMacroContext;)Ljava/lang/Object;" />
+      <scope id="3702418761451069976" at="59,88,60,85" />
+      <scope id="3702418761451070800" at="62,88,63,85" />
+      <scope id="3702418761451070991" at="65,88,66,79" />
+      <scope id="3702418761451071225" at="68,88,69,79" />
+      <scope id="3702418761451233495" at="80,93,81,165" />
+      <scope id="3702418761451074219" at="83,93,84,526" />
+      <scope id="3702418761451240318" at="86,93,87,165" />
+      <scope id="3702418761451069972" at="159,15,160,66" />
+      <scope id="3702418761451070796" at="161,15,162,66" />
+      <scope id="3702418761451070987" at="163,15,164,66" />
+      <scope id="3702418761451071221" at="165,15,166,66" />
+      <scope id="3702418761451233493" at="202,15,203,70" />
+      <scope id="3702418761451071498" at="204,15,205,70" />
+      <scope id="3702418761451240316" at="206,15,207,70" />
+      <scope id="3702418761451069975" at="59,0,62,0">
+        <var name="_context" id="3702418761451069975" />
+      </scope>
+      <scope id="3702418761451070799" at="62,0,65,0">
+        <var name="_context" id="3702418761451070799" />
+      </scope>
+      <scope id="3702418761451070990" at="65,0,68,0">
+        <var name="_context" id="3702418761451070990" />
+      </scope>
+      <scope id="3702418761451071224" at="68,0,71,0">
+        <var name="_context" id="3702418761451071224" />
+      </scope>
+      <scope id="3702418761451233494" at="80,0,83,0">
+        <var name="_context" id="3702418761451233494" />
+      </scope>
+      <scope id="3702418761451074218" at="83,0,86,0">
+        <var name="_context" id="3702418761451074218" />
+      </scope>
+      <scope id="3702418761451240317" at="86,0,89,0">
+        <var name="_context" id="3702418761451240317" />
+      </scope>
+    </file>
+  </root>
+</debug-info>
+

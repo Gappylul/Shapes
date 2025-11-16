@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <root nodeRef="r:85e2945d-cb94-49a0-8a38-0798d774be0d(Shapes.sandbox)/3702418761450108048">
+    <file name="MyDrawing.java">
+      <node id="3702418761450108048" at="14,47,15,30" concept="0" />
+      <node id="3702418761450108048" at="15,30,16,29" concept="0" />
+      <node id="3702418761450108048" at="16,29,17,33" concept="0" />
+      <node id="3702418761450108048" at="17,33,18,30" concept="0" />
+      <node id="3702418761450108048" at="18,30,19,35" concept="0" />
+      <node id="3702418761450108048" at="22,28,23,31" concept="0" />
+      <node id="3702418761450108048" at="23,31,24,56" concept="0" />
+      <node id="3702418761450108048" at="24,56,25,20" concept="0" />
+      <node id="3702418761450108048" at="25,20,26,52" concept="0" />
+      <node id="3702418761450108048" at="26,52,27,16" concept="0" />
+      <node id="3702418761450108048" at="27,16,28,26" concept="0" />
+      <node id="3702418761450108048" at="30,42,31,39" concept="3" />
+      <node id="3702418761450108048" at="31,39,32,24" concept="0" />
+      <node id="3702418761450108048" at="30,0,34,0" concept="4" trace="main#([Ljava/lang/String;)V" />
+      <node id="3702418761450108048" at="13,0,21,0" concept="2" trace="paintComponent#(Ljava/awt/Graphics;)V" />
+      <node id="3702418761450108048" at="22,0,30,0" concept="2" trace="initialize#()V" />
+      <node id="3702418761450108048" at="12,0,22,0" concept="1" trace="panel" />
+      <scope id="3702418761450108048" at="30,42,32,24">
+        <var name="canvas" id="3702418761450108048" />
+      </scope>
+      <scope id="3702418761450108048" at="30,0,34,0">
+        <var name="args" id="3702418761450108048" />
+      </scope>
+      <scope id="3702418761450108048" at="14,47,19,35" />
+      <scope id="3702418761450108048" at="22,28,28,26" />
+      <scope id="3702418761450108048" at="13,0,21,0">
+        <var name="g" id="3702418761450108048" />
+      </scope>
+      <scope id="3702418761450108048" at="22,0,30,0" />
+      <unit id="3702418761450108048" at="12,29,21,3" name="Shapes.sandbox.MyDrawing$1" />
+      <unit id="3702418761450108048" at="11,0,35,0" name="Shapes.sandbox.MyDrawing" />
+    </file>
+  </root>
+</debug-info>
+

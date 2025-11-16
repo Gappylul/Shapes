@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068390468200:jetbrains.mps.baseLanguage.structure.FieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/6329021646629104954:jetbrains.mps.baseLanguage.structure.SingleLineComment" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
+  <root>
+    <file name="ConceptPresentationAspectImpl.java">
+      <unit at="11,0,69,0" name="Shapes.structure.ConceptPresentationAspectImpl" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <unit at="10,0,38,0" name="Shapes.structure.LanguageConceptSwitch" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <unit at="15,0,128,0" name="Shapes.structure.StructureAspectDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450106873">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450106873" at="16,0,17,0" concept="1" trace="props_Shape" />
+      <node id="3702418761450106873" at="53,34,54,76" concept="3" />
+      <node id="3702418761450106873" at="54,76,55,37" concept="0" />
+      <node id="3702418761450106873" at="56,9,57,27" concept="4" />
+      <node id="3702418761450106873" at="52,39,56,9" concept="2" />
+      <scope id="3702418761450106873" at="53,34,55,37">
+        <var name="cpb" id="3702418761450106873" />
+      </scope>
+      <scope id="3702418761450106873" at="52,39,57,27" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450106873" at="16,0,17,0" concept="6" trace="Shape" />
+      <node id="3702418761450106873" at="24,53,25,44" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450106873" at="20,0,21,0" concept="1" trace="myConceptShape" />
+      <node id="3702418761450106873" at="52,39,53,30" concept="4" />
+      <node id="3702418761450106873" at="106,63,107,146" concept="3" />
+      <node id="3702418761450106873" at="107,146,108,33" concept="0" />
+      <node id="3702418761450106873" at="108,33,109,93" concept="0" />
+      <node id="3702418761450106873" at="109,93,110,17" concept="0" />
+      <node id="3702418761450180343" at="110,17,111,199" concept="0" />
+      <node id="3702418761450106873" at="111,199,112,22" concept="4" />
+      <node id="3702418761450106873" at="106,0,114,0" concept="7" trace="createDescriptorForShape#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450106873" at="52,39,53,30" />
+      <scope id="3702418761450106873" at="106,63,112,22">
+        <var name="b" id="3702418761450106873" />
+      </scope>
+      <scope id="3702418761450106873" at="106,0,114,0" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450106876">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450106876" at="13,0,14,0" concept="1" trace="props_Circle" />
+      <node id="3702418761450106876" at="32,35,33,76" concept="3" />
+      <node id="3702418761450106876" at="33,76,34,40" concept="0" />
+      <node id="3702418761450106876" at="34,40,35,38" concept="0" />
+      <node id="3702418761450106876" at="36,9,37,28" concept="4" />
+      <node id="3702418761450106876" at="31,40,36,9" concept="2" />
+      <scope id="3702418761450106876" at="32,35,35,38">
+        <var name="cpb" id="3702418761450106876" />
+      </scope>
+      <scope id="3702418761450106876" at="31,40,37,28" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450106876" at="13,0,14,0" concept="6" trace="Circle" />
+      <node id="3702418761450106876" at="21,45,22,45" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450106876" at="17,0,18,0" concept="1" trace="myConceptCircle" />
+      <node id="3702418761450106876" at="46,40,47,31" concept="4" />
+      <node id="3702418761450106876" at="76,64,77,147" concept="3" />
+      <node id="3702418761450106876" at="77,147,78,34" concept="0" />
+      <node id="3702418761450106876" at="78,34,79,38" concept="5" />
+      <node id="3702418761450106876" at="79,38,80,76" concept="0" />
+      <node id="3702418761450106876" at="80,76,81,93" concept="0" />
+      <node id="3702418761450106876" at="81,93,82,17" concept="0" />
+      <node id="3702418761450106878" at="82,17,83,108" concept="0" />
+      <node id="3702418761450106879" at="83,108,84,108" concept="0" />
+      <node id="3702418761450106880" at="84,108,85,113" concept="0" />
+      <node id="3702418761450106876" at="85,113,86,22" concept="0" />
+      <node id="3702418761450106876" at="86,22,87,22" concept="4" />
+      <node id="3702418761450106876" at="76,0,89,0" concept="7" trace="createDescriptorForCircle#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450106876" at="46,40,47,31" />
+      <scope id="3702418761450106876" at="76,64,87,22">
+        <var name="b" id="3702418761450106876" />
+      </scope>
+      <scope id="3702418761450106876" at="76,0,89,0" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450106882">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450106882" at="17,0,18,0" concept="1" trace="props_Square" />
+      <node id="3702418761450106882" at="59,35,60,76" concept="3" />
+      <node id="3702418761450106882" at="60,76,61,40" concept="0" />
+      <node id="3702418761450106882" at="61,40,62,38" concept="0" />
+      <node id="3702418761450106882" at="63,9,64,28" concept="4" />
+      <node id="3702418761450106882" at="58,40,63,9" concept="2" />
+      <scope id="3702418761450106882" at="59,35,62,38">
+        <var name="cpb" id="3702418761450106882" />
+      </scope>
+      <scope id="3702418761450106882" at="58,40,64,28" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450106882" at="17,0,18,0" concept="6" trace="Square" />
+      <node id="3702418761450106882" at="25,44,26,45" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450106882" at="21,0,22,0" concept="1" trace="myConceptSquare" />
+      <node id="3702418761450106882" at="54,40,55,31" concept="4" />
+      <node id="3702418761450106882" at="114,64,115,147" concept="3" />
+      <node id="3702418761450106882" at="115,147,116,34" concept="0" />
+      <node id="3702418761450106882" at="116,34,117,38" concept="5" />
+      <node id="3702418761450106882" at="117,38,118,76" concept="0" />
+      <node id="3702418761450106882" at="118,76,119,93" concept="0" />
+      <node id="3702418761450106882" at="119,93,120,17" concept="0" />
+      <node id="3702418761450106883" at="120,17,121,117" concept="0" />
+      <node id="3702418761450106884" at="121,117,122,117" concept="0" />
+      <node id="3702418761450106885" at="122,117,123,111" concept="0" />
+      <node id="3702418761450106882" at="123,111,124,22" concept="0" />
+      <node id="3702418761450106882" at="124,22,125,22" concept="4" />
+      <node id="3702418761450106882" at="114,0,127,0" concept="7" trace="createDescriptorForSquare#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450106882" at="54,40,55,31" />
+      <scope id="3702418761450106882" at="114,64,125,22">
+        <var name="b" id="3702418761450106882" />
+      </scope>
+      <scope id="3702418761450106882" at="114,0,127,0" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450106887">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450106887" at="12,0,13,0" concept="1" trace="props_Canvas" />
+      <node id="3702418761450106887" at="25,35,26,76" concept="3" />
+      <node id="3702418761450106887" at="26,76,27,35" concept="0" />
+      <node id="3702418761450106887" at="27,35,28,38" concept="0" />
+      <node id="3702418761450106887" at="29,9,30,28" concept="4" />
+      <node id="3702418761450106887" at="24,40,29,9" concept="2" />
+      <scope id="3702418761450106887" at="25,35,28,38">
+        <var name="cpb" id="3702418761450106887" />
+      </scope>
+      <scope id="3702418761450106887" at="24,40,30,28" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450106887" at="12,0,13,0" concept="6" trace="Canvas" />
+      <node id="3702418761450106887" at="20,116,21,45" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450106887" at="16,0,17,0" concept="1" trace="myConceptCanvas" />
+      <node id="3702418761450106887" at="44,40,45,31" concept="4" />
+      <node id="3702418761450106887" at="66,64,67,147" concept="3" />
+      <node id="3702418761450106887" at="67,147,68,33" concept="0" />
+      <node id="3702418761450106887" at="68,33,69,71" concept="0" />
+      <node id="3702418761450106887" at="69,71,70,76" concept="0" />
+      <node id="3702418761450106887" at="70,76,71,93" concept="0" />
+      <node id="3702418761450106887" at="71,93,72,17" concept="0" />
+      <node id="3702418761450106890" at="72,17,73,198" concept="0" />
+      <node id="3702418761450106887" at="73,198,74,22" concept="4" />
+      <node id="3702418761450106887" at="66,0,76,0" concept="7" trace="createDescriptorForCanvas#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450106887" at="44,40,45,31" />
+      <scope id="3702418761450106887" at="66,64,74,22">
+        <var name="b" id="3702418761450106887" />
+      </scope>
+      <scope id="3702418761450106887" at="66,0,76,0" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450152066">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450152066" at="14,0,15,0" concept="1" trace="props_Color" />
+      <node id="3702418761450152066" at="39,34,40,76" concept="3" />
+      <node id="3702418761450152066" at="40,76,41,35" concept="0" />
+      <node id="3702418761450152066" at="41,35,42,37" concept="0" />
+      <node id="3702418761450152066" at="43,9,44,27" concept="4" />
+      <node id="3702418761450152066" at="38,39,43,9" concept="2" />
+      <scope id="3702418761450152066" at="39,34,42,37">
+        <var name="cpb" id="3702418761450152066" />
+      </scope>
+      <scope id="3702418761450152066" at="38,39,44,27" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450152066" at="14,0,15,0" concept="6" trace="Color" />
+      <node id="3702418761450152066" at="22,45,23,44" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450152066" at="18,0,19,0" concept="1" trace="myConceptColor" />
+      <node id="3702418761450152066" at="48,39,49,30" concept="4" />
+      <node id="3702418761450152066" at="89,63,90,146" concept="3" />
+      <node id="3702418761450152066" at="90,146,91,33" concept="0" />
+      <node id="3702418761450152066" at="91,33,92,71" concept="0" />
+      <node id="3702418761450152066" at="92,71,93,93" concept="0" />
+      <node id="3702418761450152066" at="93,93,94,17" concept="0" />
+      <node id="3702418761450152066" at="94,17,95,21" concept="0" />
+      <node id="3702418761450152066" at="95,21,96,22" concept="4" />
+      <node id="3702418761450152066" at="89,0,98,0" concept="7" trace="createDescriptorForColor#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450152066" at="48,39,49,30" />
+      <scope id="3702418761450152066" at="89,63,96,22">
+        <var name="b" id="3702418761450152066" />
+      </scope>
+      <scope id="3702418761450152066" at="89,0,98,0" />
+    </file>
+  </root>
+  <root nodeRef="r:fa7aa46a-c725-4753-9858-4cdb1b415edc(Shapes.structure)/3702418761450180261">
+    <file name="ConceptPresentationAspectImpl.java">
+      <node id="3702418761450180261" at="15,0,16,0" concept="1" trace="props_ColorReference" />
+      <node id="3702418761450180261" at="46,43,47,76" concept="3" />
+      <node id="3702418761450180261" at="47,76,48,140" concept="0" />
+      <node id="3702418761450180261" at="48,140,49,46" concept="0" />
+      <node id="3702418761450180261" at="50,9,51,36" concept="4" />
+      <node id="3702418761450180261" at="45,48,50,9" concept="2" />
+      <scope id="3702418761450180261" at="46,43,49,46">
+        <var name="cpb" id="3702418761450180261" />
+      </scope>
+      <scope id="3702418761450180261" at="45,48,51,36" />
+    </file>
+    <file name="LanguageConceptSwitch.java">
+      <node id="3702418761450180261" at="15,0,16,0" concept="6" trace="ColorReference" />
+      <node id="3702418761450180261" at="23,44,24,53" concept="0" />
+    </file>
+    <file name="StructureAspectDescriptor.java">
+      <node id="3702418761450180261" at="19,0,20,0" concept="1" trace="myConceptColorReference" />
+      <node id="3702418761450180261" at="50,48,51,39" concept="4" />
+      <node id="3702418761450180261" at="98,72,99,155" concept="3" />
+      <node id="3702418761450180261" at="99,155,100,34" concept="0" />
+      <node id="3702418761450180261" at="100,34,101,93" concept="0" />
+      <node id="3702418761450180261" at="101,93,102,17" concept="0" />
+      <node id="3702418761450180264" at="102,17,103,170" concept="0" />
+      <node id="3702418761450180261" at="103,170,104,22" concept="4" />
+      <node id="3702418761450180261" at="98,0,106,0" concept="7" trace="createDescriptorForColorReference#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <scope id="3702418761450180261" at="50,48,51,39" />
+      <scope id="3702418761450180261" at="98,72,104,22">
+        <var name="b" id="3702418761450180261" />
+      </scope>
+      <scope id="3702418761450180261" at="98,0,106,0" />
+    </file>
+  </root>
+</debug-info>
+
